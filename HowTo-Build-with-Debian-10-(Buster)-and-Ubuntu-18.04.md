@@ -1,3 +1,4 @@
+
 # HowTo Build with Debian 10 (Buster) and Ubuntu 18.04
 
 Debian 10 and Ubuntu 18.04 contain all necessary libraries in the standard repository.
@@ -43,3 +44,5 @@ If you do not want to use an X-Server (e.g. on embedded devices) you can run gar
 This HowTo will, unfortunately, not work with Raspbian. Raspbian delivers no qtwebengine5 for compatibility reasons. So you had to build Qt first. 
 
 It is generally a good idea to compile qtwebenegine manually, cause most binary distributions Qt have deactivated the hardware acceleration for webengine videos. But hardware accelerated video is especially for Digital Signage on IoT devices essentially.
+
+![Image garlic player howto](https://garlic-player.com/images/howto.jpg)
