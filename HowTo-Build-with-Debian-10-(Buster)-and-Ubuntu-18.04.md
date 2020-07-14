@@ -40,8 +40,8 @@ If you do not want to use an X-Server (e.g. on embedded devices) you can run gar
 
 `bin/garlic-player -platform eglfs`
 
-## Limitations
-This HowTo will, unfortunately, not work with Raspbian. Raspbian delivers no qtwebengine5 for compatibility reasons. So you had to build Qt first. 
+## Limitations (Update)
+This HowTo will not work with 32Bit Raspberry Pi OS. Unfortunately the 32 Bit Raspbian delivers no qtwebengine5 for compatibility reasons. So you had to build Qt first. It works excellent with 64Bit Raspberry Pi OS Beta from July 2020.
 
 It is generally a good idea to compile qtwebenegine manually, cause most binary distributions Qt have deactivated the hardware acceleration for webengine videos. But hardware accelerated video is especially for Digital Signage on IoT devices essentially.
 
