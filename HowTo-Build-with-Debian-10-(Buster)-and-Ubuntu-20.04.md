@@ -1,7 +1,7 @@
 
 # HowTo Build with Debian 10 (Buster) and Ubuntu 20.04
 
-Debian 10 and Ubuntu 0.04 contain all necessary libraries in the standard repository.
+Debian 10 and Ubuntu 20.04 contain all necessary libraries in the standard repository.
 Building the garlic player becomes now relatively easy.
 
 ## Prepare to install and clone the github repository
